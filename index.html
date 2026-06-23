@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DJ RAW</title>
+  <style>
+    :root{
+      --bg:#f5f3ef;
+      --ink:#111111;
+      --muted:#5c5c5c;
+      --line:#d9d3cb;
+      --card:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height:1.45;
+    }
+    a{color:inherit}
+    .wrap{max-width:1180px;margin:0 auto;padding:24px}
+    .topline{
+      display:flex;justify-content:space-between;gap:16px;align-items:flex-start;
+      padding:8px 0 18px;border-bottom:1px solid var(--line);font-size:14px;
+      letter-spacing:.04em;
+    }
+    .topline .brand{font-weight:700}
+    .hero{
+      display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:stretch;
+      padding:28px 0 36px;border-bottom:1px solid var(--line);
+    }
+    .hero-copy{
+      display:flex;flex-direction:column;justify-content:space-between;gap:20px;
+      min-height:360px;
+    }
+    h1{
+      margin:0;
+      font-size:clamp(52px, 9vw, 98px);
+      line-height:.92;
+      letter-spacing:-.06em;
+    }
+    .eyebrow{
+      margin:0 0 10px;
+      font-size:14px;
+      letter-spacing:.18em;
+      text-transform:uppercase;
+      color:var(--muted);
+    }
+    .lead{
+      margin:0;
+      max-width:60ch;
+      font-size:18px;
+      color:#222;
+    }
+    .contact-row{
+      display:flex;flex-wrap:wrap;gap:12px;
+      margin-top:8px;
+    }
+    .pill{
+      display:inline-flex;align-items:center;justify-content:center;
+      padding:12px 16px;border:1px solid var(--ink);border-radius:999px;
+      text-decoration:none;font-size:14px;background:#fff;
+    }
+    .hero-image{
+      min-height:360px;border-radius:28px;overflow:hidden;border:1px solid var(--line);
+      background:#ddd;
+    }
+    .hero-image img{
+      width:100%;height:100%;object-fit:cover;display:block;
+    }
+    .info{
+      display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+      padding:28px 0;border-bottom:1px solid var(--line);
+    }
+    .info-card{
+      background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;
+      min-height:130px;
+    }
+    .kicker{margin:0 0 8px;font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+    .info-card p{margin:0;font-size:18px}
+    .section{
+      padding:30px 0;border-bottom:1px solid var(--line);
+    }
+    .section h2{
+      margin:0 0 6px;font-size:28px;letter-spacing:-.03em;
+    }
+    .section .sub{margin:0;color:var(--muted);font-size:16px}
+    .work-grid{
+      margin-top:20px;
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:18px;
+    }
+    figure{
+      margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;
+    }
+    figure img{width:100%;height:340px;object-fit:cover;display:block}
+    figcaption{padding:16px 16px 18px}
+    figcaption strong{display:block;font-size:18px;margin-bottom:6px}
+    figcaption span{display:block;color:var(--muted)}
+    .packages{
+      margin-top:20px;
+      display:grid;
+      grid-template-columns:repeat(4, 1fr);
+      gap:18px;
+    }
+    .package{
+      background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;
+    }
+    .package h3{margin:0 0 10px;font-size:22px;letter-spacing:-.03em}
+    .price{margin:0 0 14px;font-size:28px;font-weight:700}
+    .package ul{margin:0;padding-left:18px;color:#222}
+    .package li{margin:0 0 8px}
+    .cta{
+      display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:flex-start;
+      padding:24px 0 8px;
+    }
+    .footer{
+      padding:18px 0 10px;
+      color:var(--muted);
+      font-size:14px;
+      border-top:1px solid var(--line);
+    }
+    @media (max-width: 980px){
+      .hero,.info,.work-grid,.packages{grid-template-columns:1fr}
+      .hero-image figure img{height:320px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topline">
+      <div class="brand">DJ RAW</div>
+      <div>AboutWorkPackagesContact</div>
+    </div>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <div>
+          <p class="eyebrow">DJ RAW</p>
+          <h1>PHOTOGRAPHY BY DEJEAN RUSSELL</h1>
+          <p class="lead">Clean, modern photography crafted to feel editorial, confident, and timeless. From portraits to studio sessions, every image is designed to make your story look its best.</p>
+          <div class="contact-row">
+            <a class="pill" href="tel:2252786644">Call / Text 225-278-6644</a>
+            <a class="pill" href="https://instagram.com/djrawpics">Instagram @djrawpics</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="group-portrait.JPG" alt="">
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="info-card">
+        <p class="kicker">PHOTOGRAPHER</p>
+        <p>DeJean Russell</p>
+      </div>
+      <div class="info-card">
+        <p class="kicker">BASED IN</p>
+        <p>Carrollton, Georgia</p>
+      </div>
+      <div class="info-card">
+        <p class="kicker">STYLE</p>
+        <p>High-contrast, polished imagery</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>DJ RAW</h2>
+      <p class="sub">Studio energy, outdoor depth, and clean portrait storytelling.</p>
+      <p class="sub" style="margin-top:10px">Designed for clients who want images that feel refined and memorable.</p>
+    </section>
+
+    <section class="section">
+      <h2>Selected work</h2>
+      <p class="sub">A small sample of the style range and services offered</p>
+      <div class="work-grid">
+        <figure>
+          <img src="group-portrait.JPG" alt="">
+          <figcaption>
+            <strong>Group portrait</strong>
+            <span>Natural light, clean framing, and strong composition.</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="creative-portrait.JPG" alt="">
+          <figcaption>
+            <strong>Creative portrait</strong>
+            <span>Moody styling with an editorial feel.</span>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="brand-closeup.JPG" alt="">
+          <figcaption>
+            <strong>Brand-forward close-up</strong>
+            <span>Bold colors, expressive detail, and a polished finish.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Session packages</h2>
+      <p class="sub">Choose the lens to tell your story.</p>
+      <div class="packages">
+        <div class="package">
+          <h3>The Wide</h3>
+          <p class="price">$75</p>
+          <ul>
+            <li>30 minute session</li>
+            <li>All raw images included</li>
+            <li>20 edited photos</li>
+            <li>Any format or setting</li>
+          </ul>
+        </div>
+        <div class="package">
+          <h3>The Medium</h3>
+          <p class="price">$100</p>
+          <ul>
+            <li>1 hour session</li>
+            <li>All raw images included</li>
+            <li>25 edited photos</li>
+            <li>Flexible for portraits or lifestyle shoots</li>
+          </ul>
+        </div>
+        <div class="package">
+          <h3>The Close-Up</h3>
+          <p class="price">$120</p>
+          <ul>
+            <li>2 hour session</li>
+            <li>$25 deposit fee</li>
+            <li>All raw images included</li>
+            <li>50 edited photos</li>
+          </ul>
+        </div>
+        <div class="package">
+          <h3>RAW Studio</h3>
+          <p class="price">$170</p>
+          <ul>
+            <li>90 minute studio session</li>
+            <li>50 edited photos</li>
+            <li>All raw images included</li>
+            <li>Studio-ready polished look</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Book a session</h2>
+      <div class="cta">
+        <p class="sub" style="max-width:68ch">Reach DJ Raw directly for booking, questions, or to talk through the right package for your shoot.</p>
+        <div class="contact-row">
+          <a class="pill" href="tel:2252786644">225-278-6644</a>
+          <a class="pill" href="https://instagram.com/djrawpics">@djrawpics</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer">
+      <div>DJ Raw</div>
+      <div>Photography by DeJean Russell</div>
+      <div>Carrollton, Georgia • Instagram @djrawpics • Call/Text 225-278-6644</div>
+    </div>
+  </div>
+</body>
+</html>
